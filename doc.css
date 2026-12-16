@@ -1,16 +1,17 @@
 /* 개인정보 처리방침·이용약관 공통 모양 (홈과 같은 색·글꼴) */
-:root { color-scheme:light; --ink:#17120f; --teal:#1f7a78; --deep:#12504f; --sun:#ffd24a; --paper:#fff6e6; }
+:root { color-scheme:light; --ink:#17120f; --sun:#ffd24a; --paper:#fff6e6; --night:#1d1b3d; }
 * { box-sizing:border-box; min-width:0; }
-body { margin:0; background:var(--deep); color:var(--ink); font:17px/1.75 "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif; word-break:keep-all; overflow-wrap:break-word; }
+body { margin:0; background:var(--night); color:var(--ink); font:17px/1.75 "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif; word-break:keep-all; overflow-wrap:break-word; }
 h1, h2, .logo, nav { font-family:Jua, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; font-weight:400; }
 a { color:inherit; text-underline-offset:3px; }
 a:focus-visible { outline:4px solid var(--ink); outline-offset:3px; border-radius:6px; }
 .wrap { max-width:1120px; margin:0 auto; padding:0 max(5vw, 18px); }
 .doc { max-width:900px; }
 
-header { background:linear-gradient(#ff8f7c, #ffc98c); border-bottom:5px solid var(--ink); }
+header { background:linear-gradient(#3a3470, #a5487c); color:var(--paper); }
+header a:focus-visible { outline-color:var(--sun); }
 .bar { display:flex; align-items:center; justify-content:space-between; gap:12px; padding-top:14px; }
-.logo { font-size:22px; text-decoration:none; }
+.logo { font-size:24px; text-decoration:none; }
 nav { display:flex; gap:4px; }
 nav a { padding:10px 12px; text-decoration:none; font-size:18px; }
 nav a:hover { text-decoration:underline; text-decoration-thickness:3px; text-underline-offset:6px; }
@@ -27,7 +28,7 @@ h3 { font-size:19px; line-height:1.4; margin:36px 0 8px; }
 p { margin:0 0 12px; }
 ul, ol { padding-left:24px; margin:0 0 12px; }
 li { margin:4px 0; }
-main a { color:var(--deep); font-weight:700; }
+main a { color:#7b2f63; font-weight:700; }
 .tbl { width:100%; overflow-x:auto; margin:12px 0 16px; border:4px solid var(--ink); border-radius:14px; background:#fff; }
 table { width:100%; border-collapse:collapse; font-size:16px; line-height:1.6; min-width:520px; }
 th, td { border:solid #dccbb0; border-width:0 2px 2px 0; padding:10px 12px; vertical-align:top; text-align:left; }
@@ -35,7 +36,7 @@ tr > :last-child { border-right:0; }
 tr:last-child > * { border-bottom:0; }
 th { background:#ffe9a8; }
 
-footer { color:#e9f4ef; padding:30px 0 38px; font-size:15px; border-top:5px solid var(--ink); }
+footer { color:var(--paper); padding:28px 0 36px; font-size:15px; }
 footer .wrap { display:flex; flex-wrap:wrap; gap:6px 24px; align-items:center; }
 footer a { padding:8px 0; }
 footer span { margin-right:auto; }

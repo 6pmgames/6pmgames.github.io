@@ -4,85 +4,97 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>6PM Games</title>
-<meta name="description" content="작은 게임을 만드는 1인 스튜디오, 6PM Games">
-<meta name="theme-color" content="#ff9e7a">
+<meta name="description" content="하루가 끝나는 여섯 시, 그때 켜고 싶은 게임을 만듭니다. 6PM Games">
+<meta name="theme-color" content="#3a3470">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='2' width='28' height='28' rx='7' fill='%23ffd24a' stroke='%23000' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='8.2' fill='none' stroke='%23000' stroke-width='2.8'/%3E%3Cpath d='M16 12v7.6' fill='none' stroke='%23000' stroke-width='2.8' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&display=swap">
 <style>
-  :root { color-scheme:light; --ink:#17120f; --sky:#ff9e7a; --teal:#1f7a78; --deep:#12504f; --sun:#ffd24a; --paper:#fff6e6; }
-  * { box-sizing:border-box; min-width:0; }
-  html { scroll-behavior:smooth; }
-  body { margin:0; background:var(--deep); color:var(--ink); font:17px/1.65 "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif; word-break:keep-all; overflow-x:clip; }
-  h1, h2, .logo, nav, .screen { font-family:Jua, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; font-weight:400; }
-  a { color:inherit; }
-  a:focus-visible { outline:4px solid var(--ink); outline-offset:3px; border-radius:6px; }
-  .wrap { max-width:1120px; margin:0 auto; padding:0 max(5vw, 18px); }
-
-  header { background:linear-gradient(#ff8f7c, #ffc98c 78%); }
-  .bar { display:flex; align-items:center; justify-content:space-between; gap:12px; padding-top:14px; }
-  .logo { font-size:22px; text-decoration:none; }
-  nav { display:flex; gap:4px; }
-  nav a { padding:10px 12px; text-decoration:none; font-size:18px; }
-  nav a:hover { text-decoration:underline; text-decoration-thickness:3px; text-underline-offset:6px; }
-  .hello { text-align:center; padding-top:clamp(28px, 5vh, 56px); padding-bottom:8px; }
-  h1 { font-size:clamp(34px, 6vw, 56px); line-height:1.12; margin:0; }
-  .hello p { margin:12px 0 0; font-size:18px; }
-  .scene { display:block; width:100%; height:clamp(340px, 56vh, 560px); }
-
-  section { padding:clamp(48px, 8vw, 88px) 0; }
-  h2 { font-size:clamp(30px, 4.6vw, 42px); line-height:1.15; margin:0 0 22px; }
-  .games { background:var(--paper); }
-  .card { max-width:820px; border:5px solid var(--ink); border-radius:26px; background:var(--teal); padding:clamp(14px, 2.4vw, 26px); box-shadow:-9px 9px 0 var(--ink); }
-  .screen { display:grid; place-items:center; min-height:clamp(220px, 34vw, 360px); border:5px solid var(--ink); border-radius:16px; background:#0f2b33; color:var(--sun); font-size:clamp(28px, 5vw, 50px); text-align:center; padding:20px; }
-  .dots i { font-style:normal; animation:dot 1.8s steps(1) infinite; }
-  .dots i:nth-child(2) { animation-delay:.3s; }
-  .dots i:nth-child(3) { animation-delay:.6s; }
-  @keyframes dot { 0%, 70% { opacity:1; } 71%, 100% { opacity:0; } }
-
-  .about { background:var(--sun); }
-  .about p { max-width:34em; margin:0; font-size:19px; }
-  .mail { display:inline-block; margin-top:24px; padding:12px 22px; border:4px solid var(--ink); border-radius:14px; background:#fff; font-weight:700; text-decoration:none; box-shadow:-5px 5px 0 var(--ink); overflow-wrap:anywhere; }
-  .mail:hover { transform:translate(-2px, 2px); box-shadow:-3px 3px 0 var(--ink); }
-
-  footer { color:#e9f4ef; padding:30px 0 38px; font-size:15px; }
-  footer .wrap { display:flex; flex-wrap:wrap; gap:6px 24px; align-items:center; }
-  footer a { padding:8px 0; }
-  footer span { margin-right:auto; }
-  footer a:focus-visible { outline-color:var(--sun); }
-  @media (max-width:600px) { footer span { width:100%; } .logo { font-size:20px; } nav a { padding:10px 8px; font-size:17px; } }
-  @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .dots i { animation:none; } .mail:hover { transform:none; } }
+:root { color-scheme:light; --ink:#17120f; --sun:#ffd24a; --paper:#fff6e6; --night:#1d1b3d; }
+* { box-sizing:border-box; min-width:0; }
+html { scroll-behavior:smooth; }
+body { margin:0; background:var(--night); color:var(--paper); font:17px/1.65 "Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif; word-break:keep-all; overflow-x:clip; }
+h1,h2,.logo,nav,.soon { font-family:Jua,"Apple SD Gothic Neo","Malgun Gothic",sans-serif; font-weight:400; }
+a { color:inherit; }
+:focus-visible { outline:4px solid var(--sun); outline-offset:4px; border-radius:6px; }
+.wrap { width:100%; max-width:1160px; margin:0 auto; padding:0 max(5vw,20px); }
+/* 첫 화면: 5시 30분 낮 → 6시 노을 */
+.hero { position:relative; height:100svh; min-height:600px; max-height:940px; overflow:hidden; background:linear-gradient(#3a3470,#a5487c 46%,#ff8a5f 74%,#ffc76b); }
+.day { position:absolute; inset:0; background:linear-gradient(#3f9cc4,#8ccbd8 60%,#ffe6b5); opacity:0; transition:opacity 2s ease-in .3s; }
+.before .day { opacity:1; transition:none; }
+.scene { position:absolute; bottom:0; left:50%; height:100%; aspect-ratio:2; transform:translateX(calc(-50% + min(15vw,250px))); overflow:visible; }
+/* 복제한 건물(use)까지 같이 바뀌도록 색을 변수로 바꾼다 */
+@property --b1 { syntax:"<color>"; inherits:true; initial-value:#a04f7c; }
+@property --b2 { syntax:"<color>"; inherits:true; initial-value:#63386b; }
+@property --w1 { syntax:"<color>"; inherits:true; initial-value:#ffd98a; }
+@property --w2 { syntax:"<color>"; inherits:true; initial-value:#ffd98a; }
+@property --lit { syntax:"<color>"; inherits:true; initial-value:#ffe27a; }
+.hero { transition:--b1 1.6s ease-in .5s,--b2 1.6s ease-in .5s,--lit .1s 2.2s,--w1 .1s 2.5s,--w2 .1s 2.9s; }
+.hero.before { transition:none; --b1:#8fbcc6; --b2:#6b9dab; --w1:#a9ced5; --w2:#82b0bc; --lit:#7f9ba3; }
+.b1 { fill:var(--b1); } .b2 { fill:var(--b2); } .w1 { fill:var(--w1); } .w2 { fill:var(--w2); } .lit { fill:var(--lit); }
+.hand { transform-box:view-box; transform-origin:800px -52px; transition:transform 2.1s cubic-bezier(.5,0,.3,1); }
+.before .hand { transition:none; } .before .min { transform:rotate(-180deg); } .before .hour { transform:rotate(-15deg); }
+.sign { cursor:pointer; } .sign:active .face { fill:#ffe27a; }
+.top { position:relative; z-index:2; }
+.bar { display:flex; align-items:center; justify-content:space-between; padding-top:18px; }
+.logo { font-size:24px; text-decoration:none; }
+nav { display:flex; gap:6px; margin-right:-12px; } nav a { padding:10px 12px; font-size:18px; text-decoration:none; }
+nav a:hover { text-decoration:underline; text-decoration-thickness:3px; text-underline-offset:6px; }
+h1 { margin:clamp(44px,13vh,130px) 0 0; font-size:clamp(44px,6.2vw,84px); line-height:1.08; }
+/* 게임 */
+.game { padding:clamp(56px,9vw,120px) 0; }
+.game .wrap { display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); gap:clamp(28px,6vw,84px); align-items:center; }
+.art { display:block; width:100%; height:auto; aspect-ratio:1080/1240; object-fit:cover; object-position:50% 80%; border:6px solid #000; border-radius:28px; }
+h2 { margin:0; font-size:clamp(40px,5.6vw,72px); line-height:1.1; }
+.game p { margin:18px 0 0; font-size:clamp(18px,1.7vw,21px); max-width:24em; text-wrap:balance; }
+.soon { display:inline-block; margin-top:28px; padding:9px 20px 8px; background:var(--sun); color:var(--ink); border-radius:12px; font-size:20px; }
+/* 스튜디오 */
+.studio { background:var(--sun); color:var(--ink); padding:clamp(56px,8vw,104px) 0; }
+.studio h2 { font-size:clamp(32px,4.6vw,56px); line-height:1.2; }
+.studio p { margin:18px 0 0; font-size:19px; }
+.mail { display:inline-block; margin-top:26px; font-weight:700; font-size:clamp(19px,2.4vw,26px); text-decoration-thickness:3px; text-underline-offset:6px; overflow-wrap:anywhere; }
+.studio :focus-visible { outline-color:var(--ink); }
+footer { padding:28px 0 36px; font-size:15px; }
+footer .wrap { display:flex; flex-wrap:wrap; gap:4px 24px; align-items:center; } footer span { margin-right:auto; } footer a { padding:8px 0; }
+@media (max-width:760px) {
+  .scene { height:min(76%,660px); transform:translateX(-50%); }
+  h1 { margin-top:22px; text-align:center; font-size:clamp(36px,11vw,52px); }
+  .game .wrap { grid-template-columns:minmax(0,1fr); }
+  footer span { width:100%; }
+}
+@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } * { transition:none !important; } }
 </style>
 </head>
 <body>
-
-<header id="top">
-  <div class="wrap bar">
-    <a class="logo" href="#top">6PM Games</a>
-    <nav aria-label="메뉴"><a href="#games">게임</a><a href="#studio">스튜디오</a></nav>
-  </div>
-  <div class="wrap hello">
-    <h1>작은 게임을 만듭니다</h1>
-    <p>혼자서 꾸려 가는 게임 스튜디오예요.</p>
-  </div>
-
-  <svg class="scene" viewBox="0 0 1600 560" preserveAspectRatio="xMidYMax slice" role="img" aria-label="해 질 녘 거리에 불이 켜진 작은 스튜디오 건물. 창문 안에 오락기가 보인다.">
-    <circle cx="1250" cy="222" r="96" fill="#fff0b3"/>
-    <!-- 먼 건물 -->
-    <path fill="#f58b75" d="M0 480V300h120V236h130V312h110V262h150V330h100V290h180V320h200V272h140V288h250V214h130V300h90V480z"/>
-    <path fill="#ffb08a" d="M69 322h16v18h-16zM35 356h16v18h-16zM194 258h16v18h-16zM160 292h16v18h-16zM427 284h16v18h-16zM461 284h16v18h-16zM393 318h16v18h-16zM461 318h16v18h-16zM1454 236h16v18h-16zM1420 270h16v18h-16z"/>
-    <path fill="#c9615f" d="M0 480V390h90V346h150V404h120V372h170V420h160V400h320V382h100V352h140V398h130V366h120V410h100V480z"/>
-    <path fill="#e8836f" d="M157 368h16v18h-16zM191 368h16v18h-16zM123 402h16v18h-16zM191 402h16v18h-16zM1172 374h16v18h-16zM1206 374h16v18h-16zM1138 408h16v18h-16zM1206 408h16v18h-16zM1449 388h16v18h-16zM1415 422h16v18h-16z"/>
-    <!-- 구름 -->
-    <g fill="#fff6e6"><path d="M250 150a34 34 0 0 1 62-18 28 28 0 0 1 48 18 22 22 0 0 1 0 44H244a22 22 0 0 1 6-44z"/><path d="M1350 76a30 30 0 0 1 56-14 26 26 0 0 1 42 16 20 20 0 0 1 0 40h-100a20 20 0 0 1 2-42z"/></g>
-    <!-- 인도와 찻길 -->
+<header class="hero" id="top">
+  <div class="day"></div>
+  <svg class="scene" viewBox="0 -240 1600 800" role="group" aria-label="해 질 녘 거리의 작은 게임 가게. 지붕 위 시계가 여섯 시를 가리킨다.">
+    <defs><g id="far"><!-- 먼 건물 -->
+    <path class="b1" d="M0 480V300h120V236h130V312h110V262h150V330h100V290h180V320h200V272h140V288h250V214h130V300h90V480z"/>
+    <path class="w1" d="M69 322h16v18h-16zM35 356h16v18h-16zM194 258h16v18h-16zM160 292h16v18h-16zM427 284h16v18h-16zM461 284h16v18h-16zM393 318h16v18h-16zM461 318h16v18h-16zM1454 236h16v18h-16zM1420 270h16v18h-16z"/>
+    <path class="b2" d="M0 480V390h90V346h150V404h120V372h170V420h160V400h320V382h100V352h140V398h130V366h120V410h100V480z"/>
+    <path class="w2" d="M157 368h16v18h-16zM191 368h16v18h-16zM123 402h16v18h-16zM191 402h16v18h-16zM1172 374h16v18h-16zM1206 374h16v18h-16zM1138 408h16v18h-16zM1206 408h16v18h-16zM1449 388h16v18h-16zM1415 422h16v18h-16z"/>
+    </g><g id="road"><!-- 인도와 찻길 -->
     <path fill="#e9c39d" d="M0 470H1600V512H0z"/>
     <path stroke="#cfa27e" stroke-width="4" d="M60 473l-16 36 M170 473l-16 36 M280 473l-16 36 M390 473l-16 36 M500 473l-16 36 M610 473l-16 36 M720 473l-16 36 M830 473l-16 36 M940 473l-16 36 M1050 473l-16 36 M1160 473l-16 36 M1270 473l-16 36 M1380 473l-16 36 M1490 473l-16 36"/>
     <path fill="#b98a6c" d="M0 510H1600V524H0z"/>
     <path fill="#5b4a57" d="M0 524H1600V560H0z"/>
     <path stroke="#17120f" stroke-width="6" d="M0 470H1600M0 524H1600"/>
     <path stroke="#ffd24a" stroke-width="6" stroke-dasharray="54 40" d="M0 546H1600"/>
+    </g></defs>
+    <use href="#far" x="-1600"/><use href="#far"/><use href="#far" x="1600"/>
+    <g opacity=".85"><!-- 구름 -->
+    <g fill="#fff6e6"><path d="M1350 76a30 30 0 0 1 56-14 26 26 0 0 1 42 16 20 20 0 0 1 0 40h-100a20 20 0 0 1 2-42z"/></g>
+    </g>
+    <use href="#road" x="-1600"/><use href="#road" x="1600"/><use href="#road"/>
+    <path stroke="#17120f" stroke-width="12" stroke-linecap="round" d="M738 50v26M862 50v26"/>
+    <g class="sign" role="button" tabindex="0" aria-label="시계 다시 돌리기">
+      <rect class="face" x="690" y="-162" width="220" height="220" rx="52" fill="#ffd24a" stroke="#17120f" stroke-width="16"/>
+      <circle cx="800" cy="-52" r="68" fill="#fff6e6" stroke="#17120f" stroke-width="14"/>
+      <path class="hand min" d="M800-52v-42" stroke="#17120f" stroke-width="14" stroke-linecap="round"/>
+      <path class="hand hour" d="M800-52v26" stroke="#17120f" stroke-width="14" stroke-linecap="round"/>
+    </g>
     <!-- 바닥 그림자 -->
     <path fill="#b98a6c" d="M617 487 572 504H930L983 487zM424 490 394 503H464L486 490zM1200 492 1176 503H1316L1334 492z"/>
     <g stroke="#17120f" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
@@ -97,8 +109,8 @@
     <path fill="#ecd3b4" stroke="none" d="M664 108H965V120H664z"/>
     <path fill="#1f7a78" d="M614 76H986V108H614z"/>
     <path fill="#12504f" stroke="none" d="M617 79H646V105H617z"/>
-    <path fill="#ffe27a" d="M680 146H784V232H680z"/>
-    <path fill="#ffe27a" d="M816 146H920V232H816z"/>
+    <path class="lit" d="M680 146H784V232H680z"/>
+    <path class="lit" d="M816 146H920V232H816z"/>
     <path fill="none" d="M732 146v86M868 146v86"/>
     <!-- 화분 -->
     <path fill="#1f7a78" d="M758 208c-18-2-22-16-18-26 12 2 18 12 18 26zM758 208c18-2 22-16 18-26-12 2-18 12-18 26zM758 208c-11-12-9-28 0-36 9 8 11 24 0 36z"/><path fill="#e8623f" d="M742 208h32l-5 24h-22z"/>
@@ -113,7 +125,7 @@
     <path fill="#e8623f" d="M620 322H980V486H620z"/>
     <path fill="#b94629" stroke="none" d="M623 325H977V382H650V483H623z"/>
     <!-- 진열창과 오락기 -->
-    <path fill="#ffe27a" d="M664 392H820V464H664z"/>
+    <path class="lit" d="M664 392H820V464H664z"/>
     <path fill="#1f7a78" d="M684 464V402h48v62z"/>
     <path fill="#0f2b33" stroke="none" d="M690 409H726V429H690z"/>
     <path fill="#ffd24a" stroke="none" d="M696 414h6v6h-6zM710 414h10v4h-10zM704 422h12v4h-12z"/>
@@ -126,7 +138,7 @@
     <!-- 문 -->
     <path fill="#fff6e6" d="M862 386H946V486H862z"/>
     <path fill="#ecd3b4" stroke="none" d="M865 389H943V396H865z"/>
-    <path fill="#ffe27a" d="M877 404H931V446H877z"/>
+    <path class="lit" d="M877 404H931V446H877z"/>
     <circle cx="931" cy="464" r="5" fill="#17120f" stroke="none"/>
     <path fill="#fff6e6" d="M850 486H958V498H850z"/>
     <!-- 차양 -->
@@ -138,38 +150,42 @@
     <path fill="#fff6e6" d="M880.6 322H934.3L945.7 358a29.14 15 0 0 1-58.29 0z"/>
     <path fill="#1f7a78" d="M934.3 322H988.0L1004.0 358a29.14 15 0 0 1-58.29 0z"/>
     <!-- 가로등 -->
-    <path fill="#5b4a57" d="M1085 490v-14h26v14zM1093 476V296h10v180z"/><path fill="#ffe27a" d="M1086 296l-10-44h44l-10 44z"/><path fill="#5b4a57" d="M1070 252l14-18h28l14 18z"/><path fill="none" d="M1098 234v-8"/>
+    <path fill="#5b4a57" d="M1085 490v-14h26v14zM1093 476V296h10v180z"/><path class="lit" d="M1086 296l-10-44h44l-10 44z"/><path fill="#5b4a57" d="M1070 252l14-18h28l14 18z"/><path fill="none" d="M1098 234v-8"/>
     <!-- 벤치 -->
     <path fill="#5b4a57" d="M1212 408h10v84h-10zM1318 408h10v84h-10z"/><path fill="#ffd24a" d="M1194 414h152v13h-152zM1194 434h152v13h-152z"/><path fill="#ffd24a" d="M1186 456h168v13h-168z"/>
     </g>
     <text x="800" y="300" text-anchor="middle" font-family="Jua, 'Malgun Gothic', sans-serif" font-size="36" fill="#17120f">6PM Games</text>
+  
   </svg>
-</header>
-
-<main>
-  <section class="games" id="games">
-    <div class="wrap">
-      <h2>게임</h2>
-      <div class="card"><div class="screen"><span>출시 준비 중<span class="dots" aria-hidden="true"><i>.</i><i>.</i><i>.</i></span></span></div></div>
-    </div>
-  </section>
-
-  <section class="about" id="studio">
-    <div class="wrap">
-      <h2>스튜디오</h2>
-      <p>6PM Games는 1인 게임 스튜디오입니다. 궁금한 점이나 제안이 있으면 편하게 메일 주세요.</p>
-      <a class="mail" href="mailto:kdhee9901@gmail.com">kdhee9901@gmail.com</a>
-    </div>
-  </section>
-</main>
-
-<footer>
-  <div class="wrap">
-    <span>© 2026 6PM Games</span>
-    <a href="privacy.html">개인정보 처리방침 · Privacy Policy</a>
-    <a href="terms.html">서비스 이용약관 · Terms of Service</a>
+  <div class="top">
+    <div class="wrap bar"><a class="logo" href="#top">6PM Games</a><nav aria-label="메뉴"><a href="#game">게임</a><a href="#studio">스튜디오</a></nav></div>
+    <div class="wrap"><h1>여섯 시,<br>이제 놀 시간</h1></div>
   </div>
-</footer>
-
+</header>
+<main>
+  <section class="game" id="game"><div class="wrap">
+    <img class="art" src="yageun-zombie.webp" width="1080" height="1630" alt="좀비로 가득 찬 출근 버스 앞에서 깜짝 놀란 회사원">
+    <div><h2>야근 좀비</h2><p>출근 버스 문이 열렸다. 그런데 승객이 전부 좀비다.</p><span class="soon">출시 준비 중</span></div>
+  </div></section>
+  <section class="studio" id="studio"><div class="wrap">
+    <h2>하루가 끝나면<br>켜고 싶은 게임을 만듭니다</h2>
+    <p>6PM Games는 1인 게임 스튜디오입니다.</p>
+    <a class="mail" href="mailto:kdhee9901@gmail.com">kdhee9901@gmail.com</a>
+  </div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 6PM Games</span><a href="privacy.html">개인정보 처리방침 · Privacy Policy</a><a href="terms.html">서비스 이용약관 · Terms of Service</a></div></footer>
+<script>
+// 시계를 5시 30분으로 돌렸다가 6시로 보낸다. 스크립트가 꺼져 있으면 처음부터 6시 모습이다
+const hero = document.querySelector(".hero"), sign = document.querySelector(".sign");
+const play = () => {
+  if (matchMedia("(prefers-reduced-motion:reduce)").matches) return;
+  hero.classList.add("before");
+  hero.getBoundingClientRect();
+  setTimeout(() => hero.classList.remove("before"), 500);
+};
+sign.addEventListener("click", play);
+sign.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); play(); } });
+play();
+</script>
 </body>
 </html>
